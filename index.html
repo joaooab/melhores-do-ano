@@ -74,7 +74,7 @@ input[type=text]:focus{border-color:var(--gold);outline:none}
   <div class="wrap">
     <div>
       <h1>Melhores do Ano <span>da Família Tutim</span></h1>
-      <p>Natal 2026 está chegando e a votação também! Sugira as categorias que você quer ver no prêmio deste ano. As mais divertidas vão para a votação final.</p>
+      <p>Natal 2026 está chegando e a votação também! O prazo para sugerir categorias acabou. Obrigado a todo mundo que mandou ideias, as mais divertidas vão para a votação final.</p>
     </div>
     <svg viewBox="0 0 340 300" role="img" aria-label="Árvore de Natal com estrela dourada e presentes">
       <polygon points="170,18 178,40 202,40 183,54 190,77 170,63 150,77 157,54 138,40 162,40" fill="#e8b64c"/>
@@ -113,20 +113,12 @@ input[type=text]:focus{border-color:var(--gold);outline:none}
   </section>
 
   <section class="card" id="form-card">
-    <h2>Sugira categorias</h2>
-    <p class="lead">Escreva suas ideias de categoria e toque em enviar.</p>
-    <form id="form" autocomplete="off">
-      <div class="cats" id="cats"></div>
-      <button type="button" class="add" id="add">+ Adicionar categoria</button>
-      <div class="actions">
-        <button type="submit" class="primary" id="enviar">Enviar sugestões</button>
-        <span class="status" id="status" role="status"></span>
-      </div>
-      <div class="sent" id="sent" hidden aria-live="polite">
-        <b id="sent-title">Sugestões enviadas! Obrigado 🎄</b>
-        <ul id="sent-list"></ul>
-      </div>
-    </form>
+    <h2>Sugestões encerradas</h2>
+    <p class="lead">O prazo para enviar sugestões de categorias acabou. Obrigado pelas ideias! 🎄</p>
+    <div class="sent">
+      <b>Agora é com a gente.</b>
+      Estamos escolhendo as categorias finais. Fique de olho no Jornal da Família: a votação vem aí!
+    </div>
   </section>
 
 </div>
@@ -197,55 +189,6 @@ for (let i = 0; i < 28; i++) {
   $("snow").appendChild(f);
 }
 
-// campos
-const inputs = [];
-function addCampo(valor) {
-  if (inputs.length >= MAX) return null;
-  const i = inputs.length;
-  const div = el("div", "cat");
-  const num = el("span", "num", String(i + 1)); num.setAttribute("aria-hidden", "true");
-  const inp = document.createElement("input");
-  inp.type = "text"; inp.id = "c" + i; inp.maxLength = 80; inp.placeholder = "Categoria " + (i + 1);
-  inp.setAttribute("aria-label", "Categoria " + (i + 1));
-  if (valor) inp.value = valor;
-  div.append(num, inp); $("cats").appendChild(div); inputs.push(inp);
-  if (inputs.length >= MAX) $("add").hidden = true;
-  return inp;
-}
-for (let i = 0; i < 3; i++) addCampo();
-$("add").addEventListener("click", () => { const x = addCampo(); if (x) x.focus(); });
-
-function setStatus(t, cls) { const s = $("status"); s.textContent = t; s.className = "status " + (cls || ""); }
-
-const clean = s => String(s ?? "").replace(/\s+/g, " ").trim().slice(0, 80);
-const norm = s => clean(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
-  .replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim().replace(/^(o|a|os|as) /, "");
-
-const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSeyigzSKQaU9UZKJjrmfAHq5d89kdGYc9mNByFwU0hdqKCwWA/formResponse";
-const ENTRY = "entry.1533529743";
-let enviando = false;
-
-$("form").addEventListener("submit", async e => {
-  e.preventDefault();
-  if (enviando) return;
-  const vistos = new Set(), itens = [];
-  for (const t of inputs.map(x => clean(x.value))) { const k = norm(t); if (k && !vistos.has(k)) { vistos.add(k); itens.push(t); } }
-  if (!itens.length) { setStatus("Escreva pelo menos uma categoria.", "err"); inputs[0].focus(); return; }
-  enviando = true; $("enviar").disabled = true; setStatus("Enviando…"); $("sent").hidden = true;
-  try {
-    const body = new URLSearchParams(); body.append(ENTRY, itens.join("\n"));
-    // O Google não deixa outro site ler a resposta (no-cors); só um erro de rede chega aqui.
-    await fetch(FORM, { method: "POST", mode: "no-cors", body });
-    setStatus("");
-    $("sent-title").textContent = itens.length === 1 ? "Sugestão enviada! Obrigado 🎄" : itens.length + " sugestões enviadas! Obrigado 🎄";
-    $("sent-list").replaceChildren(...itens.map(t => el("li", null, t)));
-    $("sent").hidden = false;
-    inputs.forEach(x => { x.value = ""; });
-    inputs[0].focus();
-  } catch (err) {
-    setStatus("Não foi possível enviar. Confira a internet e tente de novo.", "err");
-  } finally { enviando = false; $("enviar").disabled = false; }
-});
 }
 </script>
 </body>
