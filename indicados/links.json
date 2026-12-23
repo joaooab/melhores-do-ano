@@ -1,102 +1,343 @@
-[
- {
-  "emoji": "🍔",
-  "categoria": "O mais guloso",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-guloso/"
- },
- {
-  "emoji": "🎁",
-  "categoria": "O mestre do improviso",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mestre-do-improviso/"
- },
- {
-  "emoji": "✨",
-  "categoria": "O mais vaidoso",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-vaidoso/"
- },
- {
-  "emoji": "🐢",
-  "categoria": "O mais atrasado",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-atrasado/"
- },
- {
-  "emoji": "🗣️",
-  "categoria": "O mais sem filtro",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-sem-filtro/"
- },
- {
-  "emoji": "🤢",
-  "categoria": "O mais enjoado",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-enjoado/"
- },
- {
-  "emoji": "👹",
-  "categoria": "O mais fofoqueiro",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-fofoqueiro/"
- },
- {
-  "emoji": "💼",
-  "categoria": "O mais trabalhador",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-trabalhador/"
- },
- {
-  "emoji": "🤪",
-  "categoria": "O mais avacalhado",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-avacalhado/"
- },
- {
-  "emoji": "🏆",
-  "categoria": "O mais competitivo",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-competitivo/"
- },
- {
-  "emoji": "😴",
-  "categoria": "O mais dorminhoco",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-dorminhoco/"
- },
- {
-  "emoji": "📱",
-  "categoria": "O mais viciado em celular",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-viciado-em-celular/"
- },
- {
-  "emoji": "📸",
-  "categoria": "O Influencer da família",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/influencer-da-familia/"
- },
- {
-  "emoji": "📷",
-  "categoria": "O que mais tira fotos de tudo",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/que-mais-tira-fotos-de-tudo/"
- },
- {
-  "emoji": "👨‍🍳",
-  "categoria": "O melhor cozinheiro",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/melhor-cozinheiro/"
- },
- {
-  "emoji": "🧨",
-  "categoria": "Pavio mais curto",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/pavio-mais-curto/"
- },
- {
-  "emoji": "🛠️",
-  "categoria": "Pau pra toda obra",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/pau-pra-toda-obra/"
- },
- {
-  "emoji": "👻",
-  "categoria": "O fantasma do grupo da família",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/fantasma-do-grupo-da-familia/"
- },
- {
-  "emoji": "👮‍♀️",
-  "categoria": "O que mais inventa serviço pros outros",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/que-mais-inventa-servico-pros-outros/"
- },
- {
-  "emoji": "🎲",
-  "categoria": "Melhor jogador de torrinha",
-  "url": "https://joaooab.github.io/melhores-do-ano/indicados/melhor-jogador-de-torrinha/"
- }
-]
+{
+ "pessoas": [
+  {
+   "nome": "Ana Flávia",
+   "categorias": [
+    "O mais enjoado",
+    "O mais fofoqueiro",
+    "O mais competitivo"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/ana-flavia/"
+  },
+  {
+   "nome": "Ana Paula",
+   "categorias": [
+    "O mestre do improviso",
+    "O mais competitivo",
+    "O que mais tira fotos de tudo",
+    "O que mais inventa serviço pros outros"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/ana-paula/"
+  },
+  {
+   "nome": "Arthur",
+   "categorias": [
+    "O mais vaidoso"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/arthur/"
+  },
+  {
+   "nome": "Bianca",
+   "categorias": [
+    "O mais trabalhador"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/bianca/"
+  },
+  {
+   "nome": "Carina",
+   "categorias": [
+    "O mais guloso"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/carina/"
+  },
+  {
+   "nome": "Carlos",
+   "categorias": [
+    "O mestre do improviso",
+    "O que mais inventa serviço pros outros"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/carlos/"
+  },
+  {
+   "nome": "Dalmi",
+   "categorias": [
+    "O mais guloso",
+    "O mais competitivo",
+    "O mais dorminhoco",
+    "Melhor jogador de torrinha"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/dalmi/"
+  },
+  {
+   "nome": "Eulália",
+   "categorias": [
+    "O mais vaidoso",
+    "O mais fofoqueiro"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/eulalia/"
+  },
+  {
+   "nome": "Gabryella",
+   "categorias": [
+    "O mais sem filtro"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/gabryella/"
+  },
+  {
+   "nome": "Heloísa",
+   "categorias": [
+    "O mais vaidoso"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/heloisa/"
+  },
+  {
+   "nome": "Herculis",
+   "categorias": [
+    "O mais atrasado"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/herculis/"
+  },
+  {
+   "nome": "Isaac",
+   "categorias": [
+    "O mestre do improviso",
+    "O mais atrasado",
+    "Pau pra toda obra"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/isaac/"
+  },
+  {
+   "nome": "João Alexandre",
+   "categorias": [
+    "O mais avacalhado",
+    "O que mais tira fotos de tudo"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/joao-alexandre/"
+  },
+  {
+   "nome": "João Carlos",
+   "categorias": [
+    "O mais trabalhador",
+    "O melhor cozinheiro"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/joao-carlos/"
+  },
+  {
+   "nome": "João Marcos",
+   "categorias": [
+    "O fantasma do grupo da família"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/joao-marcos/"
+  },
+  {
+   "nome": "João Vitor",
+   "categorias": [
+    "O mais trabalhador"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/joao-vitor/"
+  },
+  {
+   "nome": "Jorge Nicolau",
+   "categorias": [
+    "O mais enjoado",
+    "O mais avacalhado",
+    "Pau pra toda obra"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/jorge-nicolau/"
+  },
+  {
+   "nome": "Jovelino",
+   "categorias": [
+    "O mais enjoado",
+    "O melhor cozinheiro",
+    "Pavio mais curto",
+    "Melhor jogador de torrinha"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/jovelino/"
+  },
+  {
+   "nome": "Júnior Nicolau",
+   "categorias": [
+    "O mais fofoqueiro",
+    "Melhor jogador de torrinha"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/junior-nicolau/"
+  },
+  {
+   "nome": "Letícia",
+   "categorias": [
+    "O mais vaidoso",
+    "O Influencer da família"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/leticia/"
+  },
+  {
+   "nome": "Lucas",
+   "categorias": [
+    "O fantasma do grupo da família"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/lucas/"
+  },
+  {
+   "nome": "Luciene",
+   "categorias": [
+    "O mais atrasado",
+    "Pau pra toda obra"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/luciene/"
+  },
+  {
+   "nome": "Maria Neuza",
+   "categorias": [
+    "O mais guloso",
+    "O mais sem filtro",
+    "O mais dorminhoco"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/maria-neuza/"
+  },
+  {
+   "nome": "Matheus",
+   "categorias": [
+    "O Influencer da família"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/matheus/"
+  },
+  {
+   "nome": "Nilza",
+   "categorias": [
+    "O mais sem filtro",
+    "O mais enjoado",
+    "O mais viciado em celular",
+    "O que mais tira fotos de tudo",
+    "O melhor cozinheiro",
+    "Pavio mais curto"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/nilza/"
+  },
+  {
+   "nome": "Pablyne",
+   "categorias": [
+    "O mais viciado em celular",
+    "O Influencer da família"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/pablyne/"
+  },
+  {
+   "nome": "Paulo Victor",
+   "categorias": [
+    "O mais avacalhado"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/paulo-victor/"
+  },
+  {
+   "nome": "Thiago",
+   "categorias": [
+    "O mais viciado em celular",
+    "O fantasma do grupo da família"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/thiago/"
+  },
+  {
+   "nome": "Virgínia",
+   "categorias": [
+    "O mais trabalhador",
+    "O mais dorminhoco",
+    "Pavio mais curto",
+    "O que mais inventa serviço pros outros"
+   ],
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/virginia/"
+  }
+ ],
+ "categorias": [
+  {
+   "emoji": "🍔",
+   "categoria": "O mais guloso",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-guloso/"
+  },
+  {
+   "emoji": "🎁",
+   "categoria": "O mestre do improviso",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mestre-do-improviso/"
+  },
+  {
+   "emoji": "✨",
+   "categoria": "O mais vaidoso",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-vaidoso/"
+  },
+  {
+   "emoji": "🐢",
+   "categoria": "O mais atrasado",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-atrasado/"
+  },
+  {
+   "emoji": "🗣️",
+   "categoria": "O mais sem filtro",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-sem-filtro/"
+  },
+  {
+   "emoji": "🤢",
+   "categoria": "O mais enjoado",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-enjoado/"
+  },
+  {
+   "emoji": "👹",
+   "categoria": "O mais fofoqueiro",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-fofoqueiro/"
+  },
+  {
+   "emoji": "💼",
+   "categoria": "O mais trabalhador",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-trabalhador/"
+  },
+  {
+   "emoji": "🤪",
+   "categoria": "O mais avacalhado",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-avacalhado/"
+  },
+  {
+   "emoji": "🏆",
+   "categoria": "O mais competitivo",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-competitivo/"
+  },
+  {
+   "emoji": "😴",
+   "categoria": "O mais dorminhoco",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-dorminhoco/"
+  },
+  {
+   "emoji": "📱",
+   "categoria": "O mais viciado em celular",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/mais-viciado-em-celular/"
+  },
+  {
+   "emoji": "📸",
+   "categoria": "O Influencer da família",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/influencer-da-familia/"
+  },
+  {
+   "emoji": "📷",
+   "categoria": "O que mais tira fotos de tudo",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/que-mais-tira-fotos-de-tudo/"
+  },
+  {
+   "emoji": "👨‍🍳",
+   "categoria": "O melhor cozinheiro",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/melhor-cozinheiro/"
+  },
+  {
+   "emoji": "🧨",
+   "categoria": "Pavio mais curto",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/pavio-mais-curto/"
+  },
+  {
+   "emoji": "🛠️",
+   "categoria": "Pau pra toda obra",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/pau-pra-toda-obra/"
+  },
+  {
+   "emoji": "👻",
+   "categoria": "O fantasma do grupo da família",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/fantasma-do-grupo-da-familia/"
+  },
+  {
+   "emoji": "👮‍♀️",
+   "categoria": "O que mais inventa serviço pros outros",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/que-mais-inventa-servico-pros-outros/"
+  },
+  {
+   "emoji": "🎲",
+   "categoria": "Melhor jogador de torrinha",
+   "url": "https://joaooab.github.io/melhores-do-ano/indicados/melhor-jogador-de-torrinha/"
+  }
+ ]
+}
